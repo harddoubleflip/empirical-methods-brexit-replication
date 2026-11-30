@@ -8,7 +8,7 @@ author: |
 date: |
   | 30-11-2026
   |
-  | Code: <https://github.com/sophmei/ps3-replication>
+  | Code: <https://github.com/harddoubleflip/empirical-methods-brexit-replication>
   | The R Markdown file reproduces all tables and figures; see the README for execution instructions.
 classoption: titlepage
 geometry: margin=2.2cm
