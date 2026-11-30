@@ -75,3 +75,12 @@ The scripts run independently and export CSV and LaTeX tables to the working dir
 ## Notes on replication
 
 The original analysis was conducted in Stata. We reimplemented the replication and extensions in R, with supplementary Python scripts for the geographical robustness checks. The authors' do-file refers to `immigrant_arrival`; the variable in the dataset is `immigrant_arrivals`.
+### Figure 5: Geographical boundaries
+
+Run `python figure5_map.py` to reproduce Figure 5.
+
+The script combines the regional replication data with
+historical NUTS 2013 boundaries from Eurostat GISCO.
+
+Required Python packages: pandas, geopandas, matplotlib.
+An internet connection is required to retrieve the boundaries.
