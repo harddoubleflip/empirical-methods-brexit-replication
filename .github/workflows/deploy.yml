@@ -28,7 +28,7 @@ jobs:
 
       - name: Verify website files
         run: |
-          ls -la docs
+          ls -la docs 4
           test -f docs/index.html
 
       - name: Configure Pages
